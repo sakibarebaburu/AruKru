@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あるくる</title>
+
+    <link rel="stylesheet" href="style.css">
+
+   <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCywjobyeAEmD_2XpTIrti6GaoLHZ_-5ws&callback=initMap">
+    </script>
+</head>
+
+<body>
+
+    <h1>あるくる</h1>
+
+    <select id="time">
+        <option value="15">15分</option>
+        <option value="30">30分</option>
+        <option value="60">60分</option>
+    </select>
+
+    <button onclick="getLocation()">
+        現在地を取得
+    </button>
+
+   <div id="map"></div>
+
+        <script src="script.js"></script>
+
+            <script async defer
+                src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCywjobyeAEmD_2XpTIrti6GaoLHZ_-5ws&callback=initMap">
+        </script>
+
+</body>
+</html>
