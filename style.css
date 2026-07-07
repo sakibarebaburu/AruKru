@@ -1,15 +1,306 @@
-body {
-    margin: 0;
-    padding: 20px;
-    font-family: sans-serif;
+.selected{
+    background:#4CAF50;
+    color:white;
+    border:2px solid #4CAF50;
 }
 
-h1 {
-    text-align: center;
+body{
+    margin:0;
+    font-family:sans-serif;
 }
 
-#map {
-    width: 100%;
-    height: 500px;
-    margin-top: 20px;
+.page{
+    width:100%;
+    min-height:100vh;
+    padding:20px;
+    box-sizing:border-box;
+}
+
+#map{
+    width:100%;
+    height:70vh;
+    border-radius:15px;
+    margin-top:20px;
+}
+
+#info{
+    margin-top:20px;
+    font-size:18px;
+}
+
+button{
+    padding:15px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* =======================
+   共通
+======================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family: "Yu Gothic","Meiryo",sans-serif;
+
+    background:#f5f7fa;
+
+    color:#333;
+
+}
+
+/* =======================
+   画面
+======================= */
+
+.page{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:25px 20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/* =======================
+   タイトル
+======================= */
+
+h1{
+
+    font-size:38px;
+
+    margin-top:50px;
+
+}
+
+h2{
+
+    margin-top:25px;
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.subtitle{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    line-height:1.8;
+
+    color:#666;
+
+}
+
+/* =======================
+   ボタン
+======================= */
+
+button{
+
+    border:none;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+/* START */
+
+#startBtn{
+
+    width:80%;
+
+    max-width:320px;
+
+    margin-top:60px;
+
+    padding:18px;
+
+    font-size:24px;
+
+    background:#4CAF50;
+
+    color:white;
+
+}
+
+/* =======================
+   やりたいこと
+======================= */
+
+.purpose-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.purpose-btn{
+
+    padding:20px;
+
+    font-size:22px;
+
+    background:white;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+}
+
+/* =======================
+   時間
+======================= */
+
+.time-list{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.time-btn{
+
+    flex:1;
+
+    padding:15px;
+
+    background:white;
+
+    font-size:18px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+}
+
+/* 選択中 */
+
+.selected{
+
+    background:#4CAF50;
+
+    color:white;
+
+}
+
+/* =======================
+   検索ボタン
+======================= */
+
+#searchBtn{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:18px;
+
+    background:#2196F3;
+
+    color:white;
+
+    font-size:20px;
+
+}
+
+/* 地図 */
+
+#map{
+
+    width:100%;
+
+    height:45vh;
+
+    border-radius:20px;
+
+    margin-top:20px;
+
+}
+
+#info h2{
+
+    margin:0 0 15px 0;
+
+}
+
+#info p{
+
+    margin:10px 0;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+}
+
+/* =======================
+   地図画面ボタン
+======================= */
+
+#backBtn{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#777;
+
+    color:white;
+
+}
+
+#retryBtn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:18px;
+
+    background:#ff9800;
+
+    color:white;
+
+    font-size:18px;
+
 }

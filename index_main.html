@@ -6,33 +6,117 @@
     <title>あるくる</title>
 
     <link rel="stylesheet" href="style.css">
-
-   <script async
-        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCywjobyeAEmD_2XpTIrti6GaoLHZ_-5ws&callback=initMap">
-    </script>
 </head>
 
 <body>
 
-    <h1>あるくる</h1>
+    <!-- ===== トップ画面 ===== -->
+    <div id="homePage" class="page">
 
-    <select id="time">
-        <option value="15">15分</option>
-        <option value="30">30分</option>
-        <option value="60">60分</option>
-    </select>
+        <h1>🚶 あるくる</h1>
 
-    <button onclick="getLocation()">
-        現在地を取得
-    </button>
+        <p class="subtitle">
+            今日は何をしたい？<br>
+            あなたにぴったりのお散歩ルートをご案内します。
+        </p>
 
-   <div id="map"></div>
+        <button id="startBtn">
+            START
+        </button>
 
-        <script src="script.js"></script>
+    </div>
 
-            <script async defer
-                src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCywjobyeAEmD_2XpTIrti6GaoLHZ_-5ws&callback=initMap">
-        </script>
+    <!-- ===== 条件選択画面 ===== -->
+    <div id="selectPage" class="page" style="display: none;">
+
+        <h2>今日は何をしたい？</h2>
+
+        <div class="purpose-list">
+
+            <button class="purpose-btn" data-purpose="nature">
+                🌳<br>自然
+            </button>
+
+            <button class="purpose-btn" data-purpose="cafe">
+                ☕<br>カフェ
+            </button>
+
+            <button class="purpose-btn" data-purpose="gourmet">
+                🍜<br>グルメ
+            </button>
+
+            <button class="purpose-btn" data-purpose="view">
+                📸<br>景色
+            </button>
+
+            <button class="purpose-btn" data-purpose="tour">
+                🏛️<br>観光
+            </button>
+
+            <button class="purpose-btn" data-purpose="shopping">
+                🛍️<br>買い物
+            </button>
+
+        </div>
+
+        <h2>移動にかかる時間</h2>
+
+        <div class="time-list">
+
+            <button class="time-btn" data-time="15">
+                15分
+            </button>
+
+            <button class="time-btn" data-time="30">
+                30分
+            </button>
+
+            <button class="time-btn" data-time="60">
+                60分
+            </button>
+
+        </div>
+
+        <button id="searchBtn">
+            📍 ルートを検索
+        </button>
+
+    </div>
+
+    <!-- ===== 地図画面 ===== -->
+    <div id="mapPage" class="page" style="display: none;">
+
+        <button id="backBtn">
+            ← 条件を変更
+        </button>
+
+        <div id="map"></div>
+
+        <div id="info">
+
+            <h2>検索結果</h2>
+
+            <p id="placeName">目的地：---</p>
+
+            <p id="distance">距離：---</p>
+
+            <p id="duration">徒歩時間：---</p>
+
+        </div>
+
+        <button id="retryBtn">
+            🔄 別のルート
+        </button>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Google Maps API -->
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCywjobyeAEmD_2XpTIrti6GaoLHZ_-5ws&libraries=places&callback=initMap">
+    </script>
 
 </body>
 </html>
